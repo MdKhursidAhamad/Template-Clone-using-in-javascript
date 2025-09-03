@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>templete</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <section class="section-product">
+        <div class="container">
+            <div class="sec-h2">Product item</div>
+        </div>
+        <section class="sec-container">
+            <div class="product-container">
+            </div>
+        </section>
+    </section>
+    <template id="product-template">
+        <div class="card" id="card-value">
+            <div class="information-card">
+                <span class="span-category"></span>
+                <div class="image-container">
+                    <img src="" alt="" class="productimage">
+                </div>
+                <h2 class="product-name"></h2>
+                <div class="product-rating">
+
+                </div>
+                <p class="description"></p>
+                <div class="product-price-elements">
+                    <p class="product-price"></p>
+                    <div class="product-actual-price">50%</div>
+                </div>
+                <div class="product-stock-elements">
+                    <p class="product-property">Totol Stocks Available</p>
+                    <p class="product-stock"></p>
+                </div>
+                <div class="product-quality-elements">
+                    <p class="product-property-q">Quantity(Prices)</p>
+                    <div class="stock-elements">
+                        <button class="increment">+</button>
+                        <p class="productQ">1</p>
+                        <button class="decreaments">-</button>
+                    </div>
+                </div>
+                <div class="add-to-cart">
+                    <div class="ctn">Add to cart</div>
+                    <div class="ctn">buy now</div>
+                </div>
+            </div>
+        </div>
+    </template>
+    <script src="./script.js"></script>
+</body>
+
+</html>
